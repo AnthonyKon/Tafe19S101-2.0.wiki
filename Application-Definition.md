@@ -1,0 +1,5 @@
+ITWorks director would like to further develop an existing open source project(Start Finance App) so that the employees would be able to use it without cost. The director would like to sponsor this project with minimum costs. He has realized that the project is a small and short-term project. ITWorks would like to fork the project and call it as Start_Finance application.
+
+The existing application is not a complete product yet. ITWorks has called for open source community members to further develop the application. The director would like to be the product owner and involved in the development process. The project is developed using MS Visual Studio 2015 UWP – C# accessing to the SQLite database. The codes are version controlled and deposited in the repository using a git server.
+
+The given application has completed the development on one functional area such as Finance maintenance. The project will be developed further by our team members. The new development is required to include extra functions to maintain the Personal Information, Contact Details, Appointments & Shopping List.
